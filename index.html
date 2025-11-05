@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guia completo de Noções Gerais de Direito: Constituição Brasileira, CLT, Direito Autoral e muito mais. Material didático e acessível.">
+    <meta name="keywords" content="direito, constituição brasileira, CLT, direito do trabalho, direito autoral, legislação">
+    <meta name="author" content="Noções Gerais de Direito">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Noções Gerais de Direito - Guia Completo">
+    <meta property="og:description" content="Aprenda sobre Constituição Brasileira, CLT, Direito do Trabalho e Direito Autoral">
+    <meta property="og:type" content="website">
+    
+    <title>Noções Gerais de Direito - Guia Completo</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#hero">
+                <i class="bi bi-book-fill text-primary"></i> Noções de Direito
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menu de navegação">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#conceitos">Conceitos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#historia">História</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#constituicao">Constituição</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#trabalho">Direito do Trabalho</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#clt">CLT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#autoral">Direito Autoral</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#glossario">Glossário</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                    <li class="nav-item">
+                        <button class="btn btn-sm btn-outline-secondary ms-2" id="themeToggle" 
+                                aria-label="Alternar modo claro/escuro">
+                            <i class="bi bi-moon-fill" id="themeIcon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-3 fw-bold mb-4 fade-in">Noções Gerais de Direito</h1>
+                    <p class="lead mb-5 fade-in-delay">
+                        Guia completo e didático sobre Constituição Brasileira, Direito do Trabalho, 
+                        CLT e Direito Autoral. Material de estudo acessível e organizado.
+                    </p>
+                    <div class="d-flex gap-3 justify-content-center flex-wrap fade-in-delay-2">
+                        <button class="btn btn-primary btn-lg" onclick="window.print()" aria-label="Imprimir página">
+                            <i class="bi bi-printer-fill"></i> Imprimir
+                        </button>
+                        <button class="btn btn-outline-primary btn-lg" id="downloadPDF" aria-label="Baixar resumo em PDF">
+                            <i class="bi bi-file-earmark-pdf-fill"></i> Baixar Resumo (PDF)
+                        </button>
+                        <a href="#conceitos" class="btn btn-outline-secondary btn-lg" aria-label="Começar a ler">
+                            <i class="bi bi-arrow-down-circle"></i> Começar
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conceitos -->
+    <section id="conceitos" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="bi bi-lightbulb-fill text-primary"></i> Conceitos Fundamentais
+            </h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 card-hover">
+                        <div class="card-body">
+                            <div class="icon-box mb-3">
+                                <i class="bi bi-scales display-4 text-primary"></i>
+                            </div>
+                            <h3 class="h5 card-title">O que é Direito?</h3>
+                            <p class="card-text">
+                                Direito é o conjunto de normas que regulam a vida em sociedade, estabelecendo 
+                                regras de conduta e garantindo direitos e deveres de todos os cidadãos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 card-hover">
+                        <div class="card-body">
+                            <div class="icon-box mb-3">
+                                <i class="bi bi-building display-4 text-success"></i>
+                            </div>
+                            <h3 class="h5 card-title">Direito Público</h3>
+                            <p class="card-text">
+                                Regula as relações entre o Estado e os particulares, incluindo Direito 
+                                Constitucional, Administrativo, Penal e Tributário.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 card-hover">
+                        <div class="card-body">
+                            <div class="icon-box mb-3">
+                                <i class="bi bi-people-fill display-4 text-info"></i>
+                            </div>
+                            <h3 class="h5 card-title">Direito Privado</h3>
+                            <p class="card-text">
+                                Regula as relações entre particulares, como Direito Civil, Comercial, 
+                                do Consumidor e do Trabalho.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 card-hover">
+                        <div class="card-body">
+                            <div class="icon-box mb-3">
+                                <i class="bi bi-bank display-4 text-warning"></i>
+                            </div>
+                            <h3 class="h5 card-title">Fontes do Direito</h3>
+                            <p class="card-text">
+                                Lei, costume, jurisprudência e doutrina. A Constituição Federal é a lei 
+                                suprema, base de todo ordenamento jurídico brasileiro.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 card-hover">
+                        <div class="card-body">
+                            <div class="icon-box mb-3">
+                                <i class="bi bi-shield-check display-4 text-danger"></i>
+                            </div>
+                            <h3 class="h5 card-title">Direitos Fundamentais</h3>
+                            <p class="card-text">
+                                Garantias básicas de todo cidadão: vida, liberdade, igualdade, segurança 
+                                e propriedade. São invioláveis e inalienáveis.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 card-hover">
+                        <div class="card-body">
+                            <div class="icon-box mb-3">
+                                <i class="bi bi-journal-text display-4 text-secondary"></i>
+                            </div>
+                            <h3 class="h5 card-title">Ordenamento Jurídico</h3>
+                            <p class="card-text">
+                                Sistema hierárquico de normas: Constituição Federal, leis complementares, 
+                                leis ordinárias, decretos e normas infralegais.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- História da Constituição -->
+    <section id="historia" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="bi bi-clock-history text-primary"></i> História da Constituição Brasileira
+            </h2>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3 class="h5 fw-bold">1824 - Primeira Constituição</h3>
+                                <p>
+                                    Constituição Imperial outorgada por D. Pedro I. Estabeleceu o regime 
+                                    monárquico constitucional com quatro poderes (incluindo o Moderador).
+                                </p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3 class="h5 fw-bold">1891 - República</h3>
+                                <p>
+                                    Primeira Constituição Republicana. Instituiu o federalismo, presidencialismo 
+                                    e a separação entre Igreja e Estado.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3 class="h5 fw-bold">1934 - Era Vargas</h3>
+                                <p>
+                                    Introduziu direitos sociais e trabalhistas. Criou a Justiça Eleitoral 
+                                    e garantiu o voto feminino.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3 class="h5 fw-bold">1937 - Estado Novo</h3>
+                                <p>
+                                    Constituição autoritária outorgada por Getúlio Vargas. Concentrou 
+                                    poderes no Executivo.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3 class="h5 fw-bold">1946 - Redemocratização</h3>
+                                <p>
+                                    Restaurou direitos e garantias individuais. Manteve conquistas sociais 
+                                    e trabalhistas.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3 class="h5 fw-bold">1967/1969 - Regime Militar</h3>
+                                <p>
+                                    Constituições do período militar com forte centralização do poder e 
+                                    restrição de direitos políticos.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="timeline-item highlight">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3 class="h5 fw-bold">1988 - Constituição Cidadã</h3>
+                                <p>
+                                    Constituição atual, promulgada após o fim da ditadura. Ampliou direitos 
+                                    sociais, garantias individuais e fortaleceu a democracia. Conhecida como 
+                                    "Constituição Cidadã".
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principais itens da Constituição -->
+    <section id="constituicao" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="bi bi-file-earmark-text-fill text-primary"></i> Principais Itens da Constituição
+            </h2>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card border-primary card-hover h-100">
+                        <div class="card-header bg-primary text-white">
+                            <h3 class="h5 mb-0"><i class="bi bi-star-fill"></i> Direitos e Garantias Fundamentais</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Direito à vida e dignidade humana</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Liberdade de expressão e pensamento</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Igualdade perante a lei</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Direito à propriedade privada</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Inviolabilidade de domicílio</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success"></i> Liberdade de locomoção</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card border-success card-hover h-100">
+                        <div class="card-header bg-success text-white">
+                            <h3 class="h5 mb-0"><i class="bi bi-heart-fill"></i> Direitos Sociais</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary"></i> Educação e saúde públicas</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary"></i> Trabalho e previdência social</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary"></i> Moradia e alimentação</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary"></i> Lazer e segurança</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary"></i> Proteção à maternidade e infância</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary"></i> Assistência aos desamparados</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card border-info card-hover h-100">
+                        <div class="card-header bg-info text-white">
+                            <h3 class="h6 mb-0"><i class="bi bi-diagram-3-fill"></i> Organização do Estado</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="small mb-2"><strong>República Federativa:</strong> União, Estados, DF e Municípios</p>
+                            <p class="small mb-2"><strong>Três Poderes:</strong> Executivo, Legislativo e Judiciário</p>
+                            <p class="small mb-0"><strong>Princípios:</strong> Soberania, cidadania, dignidade, valores sociais do trabalho</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card border-warning card-hover h-100">
+                        <div class="card-header bg-warning text-dark">
+                            <h3 class="h6 mb-0"><i class="bi bi-shield-fill-check"></i> Ordem Econômica</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="small mb-2"><strong>Livre iniciativa:</strong> Valorização do trabalho humano</p>
+                            <p class="small mb-2"><strong>Propriedade privada:</strong> Com função social</p>
+                            <p class="small mb-0"><strong>Defesa:</strong> Do consumidor e meio ambiente</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card border-danger card-hover h-100">
+                        <div class="card-header bg-danger text-white">
+                            <h3 class="h6 mb-0"><i class="bi bi-flag-fill"></i> Ordem Social</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="small mb-2"><strong>Seguridade Social:</strong> Saúde, previdência e assistência</p>
+                            <p class="small mb-2"><strong>Educação e Cultura:</strong> Direito de todos</p>
+                            <p class="small mb-0"><strong>Proteção:</strong> Família, criança, adolescente e idoso</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Direito do Trabalho -->
+    <section id="trabalho" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="bi bi-briefcase-fill text-primary"></i> Direito do Trabalho
+            </h2>
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <div class="alert alert-info" role="alert">
+                        <h4 class="alert-heading"><i class="bi bi-info-circle-fill"></i> O que é?</h4>
+                        <p class="mb-0">
+                            O Direito do Trabalho regula as relações entre empregadores e empregados, 
+                            estabelecendo direitos e deveres de ambas as partes. Visa proteger o 
+                            trabalhador, parte mais vulnerável da relação.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-box text-center">
+                        <div class="icon-wrapper mb-3">
+                            <i class="bi bi-person-badge display-4 text-primary"></i>
+                        </div>
+                        <h3 class="h5">Requisitos da Relação</h3>
+                        <p class="text-muted small">
+                            Pessoalidade, subordinação, onerosidade e não eventualidade
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-box text-center">
+                        <div class="icon-wrapper mb-3">
+                            <i class="bi bi-file-text display-4 text-success"></i>
+                        </div>
+                        <h3 class="h5">Contrato de Trabalho</h3>
+                        <p class="text-muted small">
+                            Por prazo determinado, indeterminado, temporário ou intermitente
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-box text-center">
+                        <div class="icon-wrapper mb-3">
+                            <i class="bi bi-cash-coin display-4 text-warning"></i>
+                        </div>
+                        <h3 class="h5">Salário e Adicionais</h3>
+                        <p class="text-muted small">
+                            Salário-mínimo, hora extra, adicional noturno, periculosidade
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="feature-box text-center">
+                        <div class="icon-wrapper mb-3">
+                            <i class="bi bi-calendar-check display-4 text-info"></i>
+                        </div>
+                        <h3 class="h5">Jornada de Trabalho</h3>
+                        <p class="text-muted small">
+                            Máximo 8h diárias e 44h semanais, com intervalo obrigatório
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-lg-10 mx-auto">
+                    <div class="card shadow-sm">
+                        <div class="card-header bg-primary text-white">
+                            <h3 class="h5 mb-0">Principais Direitos do Trabalhador</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"><i class="bi bi-check2 text-success"></i> FGTS (8% do salário)</li>
+                                        <li class="list-group-item"><i class="bi bi-check2 text-success"></i> 13º salário</li>
+                                        <li class="list-group-item"><i class="bi bi-check2 text-success"></i> Férias remuneradas (1/3 a mais)</li>
+                                        <li class="list-group-item"><i class="bi bi-check2 text-success"></i> Aviso prévio</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item"><i class="bi bi-check2 text-success"></i> Seguro-desemprego</li>
+                                        <li class="list-group-item"><i class="bi bi-check2 text-success"></i> Licença-maternidade e paternidade</li>
+                                        <li class="list-group-item"><i class="bi bi-check2 text-success"></i> Vale-transporte</li>
+                                        <li class="list-group-item"><i class="bi bi-check2 text-success"></i> Descanso semanal remunerado</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLT -->
+    <section id="clt" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="bi bi-journal-bookmark-fill text-primary"></i> Principais Itens da CLT
+            </h2>
+            <div class="row mb-4">
+                <div class="col-lg-8 mx-auto">
+                    <div class="alert alert-primary" role="alert">
+                        <strong><i class="bi bi-info-circle"></i> Consolidação das Leis do Trabalho (CLT)</strong><br>
+                        Criada em 1943, a CLT unificou toda a legislação trabalhista brasileira. 
+                        Foi atualizada pela Reforma Trabalhista de 2017.
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Accordion -->
+            <div class="row mb-5">
+                <div class="col-lg-10 mx-auto">
+                    <div class="accordion" id="cltAccordion">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" 
+                                        data-bs-target="#clt1" aria-expanded="true" aria-controls="clt1">
+                                    <i class="bi bi-clock-fill me-2 text-primary"></i> Jornada de Trabalho
+                                </button>
+                            </h3>
+                            <div id="clt1" class="accordion-collapse collapse show" data-bs-parent="#cltAccordion">
+                                <div class="accordion-body">
+                                    <strong>Duração normal:</strong> 8 horas diárias e 44 horas semanais.<br>
+                                    <strong>Hora extra:</strong> Mínimo 50% sobre a hora normal (100% aos domingos e feriados).<br>
+                                    <strong>Intervalo intrajornada:</strong> 1 a 2 horas para jornadas acima de 6 horas.<br>
+                                    <strong>Descanso semanal:</strong> 24 horas consecutivas, preferencialmente aos domingos.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                        data-bs-target="#clt2" aria-expanded="false" aria-controls="clt2">
+                                    <i class="bi bi-currency-dollar me-2 text-success"></i> Salário e Remuneração
+                                </button>
+                            </h3>
+                            <div id="clt2" class="accordion-collapse collapse" data-bs-parent="#cltAccordion">
+                                <div class="accordion-body">
+                                    <strong>Salário-mínimo:</strong> Valor fixado em lei, reajustado anualmente.<br>
+                                    <strong>Piso salarial:</strong> Valor mínimo da categoria (convenção coletiva).<br>
+                                    <strong>Equiparação salarial:</strong> Mesmo salário para mesma função e produtividade.<br>
+                                    <strong>Irredutibilidade:</strong> Salário não pode ser reduzido, salvo acordo coletivo.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                        data-bs-target="#clt3" aria-expanded="false" aria-controls="clt3">
+                                    <i class="bi bi-umbrella-fill me-2 text-info"></i> Férias
+                                </button>
+                            </h3>
+                            <div id="clt3" class="accordion-collapse collapse" data-bs-parent="#cltAccordion">
+                                <div class="accordion-body">
+                                    <strong>Período aquisitivo:</strong> 12 meses de trabalho.<br>
+                                    <strong>Duração:</strong> 30 dias após cada período aquisitivo completo.<br>
+                                    <strong>Remuneração:</strong> Salário normal acrescido de 1/3.<br>
+                                    <strong>Fracionamento:</strong> Pode ser dividida em até 3 períodos (um de no mínimo 14 dias).
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                        data-bs-target="#clt4" aria-expanded="false" aria-controls="clt4">
+                                    <i class="bi bi-gift-fill me-2 text-warning"></i> 13º Salário
+                                </button>
+                            </h3>
+                            <div id="clt4" class="accordion-collapse collapse" data-bs-parent="#cltAccordion">
+                                <div class="accordion-body">
+                                    <strong>Gratificação natalina:</strong> Valor correspondente a 1/12 da remuneração por mês trabalhado.<br>
+                                    <strong>Pagamento:</strong> Primeira parcela até 30/11, segunda até 20/12.<br>
+                                    <strong>Base de cálculo:</strong> Salário integral de dezembro.<br>
+                                    <strong>Proporcional:</strong> Para contratos com menos de 1 ano.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                        data-bs-target="#clt5" aria-expanded="false" aria-controls="clt5">
+                                    <i class="bi bi-door-open-fill me-2 text-danger"></i> Rescisão do Contrato
+                                </button>
+                            </h3>
+                            <div id="clt5" class="accordion-collapse collapse" data-bs-parent="#cltAccordion">
+                                <div class="accordion-body">
+                                    <strong>Sem justa causa:</strong> Aviso prévio, saldo de salário, férias, 13º, FGTS + 40%.<br>
+                                    <strong>Com justa causa:</strong> Apenas saldo de salário e férias vencidas.<br>
+                                    <strong>Pedido de demissão:</strong> Saldo de salário, férias proporcionais e 13º proporcional.<br>
+                                    <strong>Acordo:</strong> 20% de multa do FGTS, metade do aviso prévio, saque de 80% do FGTS.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabela Responsiva -->
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <h3 class="h4 mb-4 text-center">Tabela Comparativa - Tipos de Contrato</h3>
+                    <div class="table-responsive">
+                        <table class="table table-striped table-hover table-bordered">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th scope="col">Tipo de Contrato</th>
+                                    <th scope="col">Duração</th>
+                                    <th scope="col">FGTS</th>
+                                    <th scope="col">Férias</th>
+                                    <th scope="col">13º Salário</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Indeterminado</th>
+                                    <td>Sem prazo definido</td>
+                                    <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                                    <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                                    <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Determinado</th>
+                                    <td>Até 2 anos</td>
+                                    <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                                    <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                                    <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Temporário</th>
+                                    <td>Até 180 dias (prorrogável)</td>
+                                    <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                                    <td class="text-center">Proporcional</td>
+                                    <td class="text-center">Proporcional</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Intermitente</th>
+                                    <td>Períodos alternados</td>
+                                    <td class="text-center"><i class="bi bi-check-circle-fill text-success"></i></td>
+                                    <td class="text-center">Proporcional</td>
+                                    <td class="text-center">Proporcional</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Estágio</th>
+                                    <td>Até 2 anos</td>
+                                    <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                                    <td class="text-center">30 dias a cada 12 meses</td>
+                                    <td class="text-center"><i class="bi bi-x-circle-fill text-danger"></i></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Direito Autoral -->
+    <section id="autoral" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="bi bi-pen-fill text-primary"></i> Direito Autoral
+            </h2>
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card shadow-sm">
+                        <div class="card-body p-4">
+                            <h3 class="h5 card-title text-primary">O que é Direito Autoral?</h3>
+                            <p class="card-text">
+                                O Direito Autoral protege criações intelectuais, garantindo ao autor 
+                                direitos morais (paternidade, integridade) e patrimoniais (exploração econômica) 
+                                sobre suas obras. Regulado pela Lei 9.610/98.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4 mb-5">
+                <div class="col-md-6 col-lg-3">
+                    <div class="icon-card text-center p-4">
+                        <i class="bi bi-book display-3 text-primary mb-3"></i>
+                        <h3 class="h6">Obras Literárias</h3>
+                        <p class="small text-muted">Livros, artigos, roteiros, poemas</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="icon-card text-center p-4">
+                        <i class="bi bi-music-note-beamed display-3 text-success mb-3"></i>
+                        <h3 class="h6">Obras Musicais</h3>
+                        <p class="small text-muted">Músicas, composições, letras</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="icon-card text-center p-4">
+                        <i class="bi bi-palette display-3 text-warning mb-3"></i>
+                        <h3 class="h6">Obras Artísticas</h3>
+                        <p class="small text-muted">Pinturas, esculturas, fotografias</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="icon-card text-center p-4">
+                        <i class="bi bi-film display-3 text-info mb-3"></i>
+                        <h3 class="h6">Obras Audiovisuais</h3>
+                        <p class="small text-muted">Filmes, vídeos, animações</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="card h-100 border-success">
+                        <div class="card-header bg-success text-white">
+                            <h3 class="h6 mb-0"><i class="bi bi-shield-check"></i> Direitos Morais</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="mb-0">
+                                <li>Paternidade da obra (ser reconhecido como autor)</li>
+                                <li>Integridade (impedir modificações)</li>
+                                <li>Inédito (publicar ou não)</li>
+                                <li>Retirada de circulação</li>
+                                <li>Inalienáveis e irrenunciáveis</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="card h-100 border-primary">
+                        <div class="card-header bg-primary text-white">
+                            <h3 class="h6 mb-0"><i class="bi bi-cash-stack"></i> Direitos Patrimoniais</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="mb-0">
+                                <li>Reprodução (cópias físicas ou digitais)</li>
+                                <li>Distribuição e comercialização</li>
+                                <li>Tradução e adaptação</li>
+                                <li>Comunicação ao público</li>
+                                <li>Transferíveis e renunciáveis</li>
+                                <li>Duração: 70 anos após morte do autor</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="alert alert-warning" role="alert">
+                        <h4 class="alert-heading"><i class="bi bi-exclamation-triangle-fill"></i> Importante!</h4>
+                        <p class="mb-0">
+                            A violação de direitos autorais (plágio, pirataria) é crime previsto 
+                            no Código Penal, com pena de 3 meses a 4 anos de prisão e multa. 
+                            Sempre cite as fontes e respeite as licenças de uso.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Glossário -->
+    <section id="glossario" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="bi bi-card-list text-primary"></i> Glossário Jurídico
+            </h2>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="row row-cols-1 row-cols-md-2 g-4">
+                        <div class="col">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h3 class="h6 text-primary mb-2">Jurisprudência</h3>
+                                    <p class="small mb-0">Conjunto de decisões reiteradas dos tribunais sobre determinado tema, servindo como orientação para casos semelhantes.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h3 class="h6 text-primary mb-2">Súmula</h3>
+                                    <p class="small mb-0">Enunciado que resume o entendimento consolidado de um tribunal sobre determinada matéria jurídica.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h3 class="h6 text-primary mb-2">Mandado de Segurança</h3>
+                                    <p class="small mb-0">Ação judicial para proteger direito líquido e certo violado por autoridade pública.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h3 class="h6 text-primary mb-2">Habeas Corpus</h3>
+                                    <p class="small mb-0">Remédio constitucional para proteger a liberdade de locomoção ameaçada ou violada ilegalmente.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h3 class="h6 text-primary mb-2">Inconstitucionalidade</h3>
+                                    <p class="small mb-0">Quando uma lei ou ato normativo contraria a Constituição Federal, podendo ser declarada inválida.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h3 class="h6 text-primary mb-2">Prescrição</h3>
+                                    <p class="small mb-0">Perda do direito de ação pelo decurso do tempo estabelecido em lei.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h3 class="h6 text-primary mb-2">Decadência</h3>
+                                    <p class="small mb-0">Extinção de um direito pelo não exercício no prazo legal estabelecido.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h3 class="h6 text-primary mb-2">Jurídico</h3>
+                                    <p class="small mb-0">Relativo ao direito ou conforme as leis; que tem valor legal.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h3 class="h6 text-primary mb-2">Lide</h3>
+                                    <p class="small mb-0">Conflito de interesses qualificado por uma pretensão resistida que será objeto de processo judicial.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h3 class="h6 text-primary mb-2">Sentença</h3>
+                                    <p class="small mb-0">Decisão do juiz que põe fim ao processo, resolvendo ou não o mérito da causa.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h3 class="h6 text-primary mb-2">Recurso</h3>
+                                    <p class="small mb-0">Meio de impugnar decisão judicial, solicitando sua reforma ou anulação por instância superior.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <h3 class="h6 text-primary mb-2">Dolo</h3>
+                                    <p class="small mb-0">Intenção deliberada de praticar ato ilícito; má-fé; vontade consciente de causar dano.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">
+                <i class="bi bi-envelope-fill text-primary"></i> Entre em Contato
+            </h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card shadow">
+                        <div class="card-body p-4 p-md-5">
+                            <form id="contactForm">
+                                <div class="row mb-3">
+                                    <div class="col-md-6 mb-3 mb-md-0">
+                                        <label for="nome" class="form-label">Nome Completo <span class="text-danger">*</span></label>
+                                        <input type="text" class="form-control" id="nome" name="nome" required 
+                                               aria-required="true" aria-label="Digite seu nome completo">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label">E-mail <span class="text-danger">*</span></label>
+                                        <input type="email" class="form-control" id="email" name="email" required 
+                                               aria-required="true" aria-label="Digite seu e-mail">
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="assunto" class="form-label">Assunto <span class="text-danger">*</span></label>
+                                    <select class="form-select" id="assunto" name="assunto" required 
+                                            aria-required="true" aria-label="Selecione o assunto">
+                                        <option value="" selected disabled>Selecione...</option>
+                                        <option value="duvida">Dúvida Jurídica</option>
+                                        <option value="sugestao">Sugestão</option>
+                                        <option value="correcao">Correção de Conteúdo</option>
+                                        <option value="outros">Outros</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="mensagem" class="form-label">Mensagem <span class="text-danger">*</span></label>
+                                    <textarea class="form-control" id="mensagem" name="mensagem" rows="5" required 
+                                              aria-required="true" aria-label="Digite sua mensagem"></textarea>
+                                </div>
+                                <div class="d-grid">
+                                    <button type="submit" class="btn btn-primary btn-lg">
+                                        <i class="bi bi-send-fill"></i> Enviar Mensagem
+                                    </button>
+                                </div>
+                            </form>
+                            <div id="formMessage" class="mt-3" role="alert" aria-live="polite"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h3 class="h5 mb-3"><i class="bi bi-book-fill"></i> Noções de Direito</h3>
+                    <p class="small">
+                        Material educativo sobre fundamentos do Direito Brasileiro. 
+                        Conteúdo didático para estudos e consultas.
+                    </p>
+                </div>
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h3 class="h5 mb-3">Links Úteis</h3>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="http://www.planalto.gov.br" target="_blank" rel="noopener" class="text-light text-decoration-none">Constituição Federal</a></li>
+                        <li class="mb-2"><a href="http://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm" target="_blank" rel="noopener" class="text-light text-decoration-none">CLT Completa</a></li>
+                        <li class="mb-2"><a href="http://www.stf.jus.br" target="_blank" rel="noopener" class="text-light text-decoration-none">Supremo Tribunal Federal</a></li>
+                        <li class="mb-2"><a href="http://www.tst.jus.br" target="_blank" rel="noopener" class="text-light text-decoration-none">TST - Tribunal Superior do Trabalho</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h3 class="h5 mb-3">Aviso Legal</h3>
+                    <p class="small">
+                        Este site tem caráter exclusivamente informativo e educacional. 
+                        Não substitui consultoria jurídica profissional. Em caso de dúvidas 
+                        específicas, consulte um advogado.
+                    </p>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="text-center small">
+                <p class="mb-0">© 2024 Noções Gerais de Direito. Material educativo para estudos.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button id="backToTop" class="btn btn-primary btn-floating" aria-label="Voltar ao topo">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
